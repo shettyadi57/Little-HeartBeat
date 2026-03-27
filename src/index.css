@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-pink-50: #FFF0F3;
+  --color-pink-100: #FFDDE4;
+  --color-pink-200: #FFB3C1;
+  --color-pink-300: #FF85A1;
+  --color-pink-400: #FF758F;
+  --color-pink-500: #FF4D6D;
+  --color-pink-600: #C9184A;
+}
+
+body {
+  @apply bg-[#FFF5F7] text-gray-800 antialiased;
+}
+
+.animate-in {
+  animation: animate-in 0.5s ease-out;
+}
+
+@keyframes animate-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
